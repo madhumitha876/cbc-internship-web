@@ -1,0 +1,1 @@
+# Full-stack Web uses Node.js 22.13 or newer, no packages needed

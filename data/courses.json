@@ -1,0 +1,44 @@
+[
+ {
+  "id": 1,
+  "title": "Python for beginners",
+  "level": "Beginner",
+  "weeks": 4,
+  "fee": 0
+ },
+ {
+  "id": 2,
+  "title": "Web basics: HTML, CSS, JS",
+  "level": "Beginner",
+  "weeks": 3,
+  "fee": 0
+ },
+ {
+  "id": 3,
+  "title": "SQL and data",
+  "level": "Beginner",
+  "weeks": 3,
+  "fee": 1499
+ },
+ {
+  "id": 4,
+  "title": "Node.js APIs",
+  "level": "Intermediate",
+  "weeks": 4,
+  "fee": 2499
+ },
+ {
+  "id": 5,
+  "title": "React front end",
+  "level": "Intermediate",
+  "weeks": 5,
+  "fee": 2999
+ },
+ {
+  "id": 6,
+  "title": "Cloud and DevOps",
+  "level": "Intermediate",
+  "weeks": 6,
+  "fee": 3999
+ }
+]
