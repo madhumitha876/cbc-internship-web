@@ -1,10 +1,10 @@
 # Day 1: HTML: the page skeleton
 
-What I built: ...
+What I built: Created a personal portfolio webpage using HTML with my name, project, navigation links and contact section
 
-What it printed: ...
+What it printed: The JavaScript checker successfully passed all 7 HTML validation tests.
 
-What I learned: ...
+What I learned: Learned HTML tags, attributes, nesting, semantic elements, headings, images and how to validate an HTML webpage.
 
 ![output](output_day1.png)
 
