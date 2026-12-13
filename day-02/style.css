@@ -1,0 +1,9 @@
+/* day-02/style.css  - link it in index.html: <link rel="stylesheet" href="style.css"> */
+:root { --brand: #1E5EEB; --ink: #10213F; --gap: 16px; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.6 system-ui, sans-serif; color: var(--ink); }
+header { display: flex; justify-content: space-between; align-items: center; padding: var(--gap); background: var(--brand); color: #fff; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: var(--gap); padding: var(--gap); }
+.card { border: 1px solid #E2E8F7; border-radius: 14px; padding: var(--gap); }
+img { max-width: 100%; height: auto; }
+@media (max-width: 600px) { header { flex-direction: column; gap: 8px; } body { font-size: 15px; } }
