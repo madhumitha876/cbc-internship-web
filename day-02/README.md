@@ -1,10 +1,10 @@
 # Day 2: CSS: layout that works on phones
 
-What I built: ...
+What I built:Created a responsive webpage using CSS Flexbox, Grid and media queries.
 
-What it printed: ...
+What it printed: All 6 CSS checks passed successfully.
 
-What I learned: ...
+What I learned:Learned CSS variables, box-sizing, Flexbox, Grid and responsive design for mobile screens.
 
 ![output](output_day2.png)
 
