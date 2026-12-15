@@ -1,10 +1,10 @@
 # Day 3: JavaScript basics
 
-What I built: ...
+What I built: A JavaScript product analysis program using real product data from a JSON file. It calculates stock availability, total stock value, product categories, top-rated products, and the most expensive book.
 
-What it printed: ...
+What it printed: Total products, in-stock and out-of-stock counts, total stock value in Rs, products per category, top-rated products, products under Rs 200, and the most expensive book.
 
-What I learned: ...
+What I learned: I learned how to use const, arrays, objects, filter(), reduce(), sort(), map(), arrow functions, and console.log() to analyze real-world data using JavaScript.
 
 ![output](output_day3.png)
 
