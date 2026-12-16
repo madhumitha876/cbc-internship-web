@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Cart</title></head>
+<body>
+<h1>Mini shop</h1><div id="list"></div><h2>Cart</h2><div id="cart"></div>
+<script src="cart.js"></script>
+<script>
+let cart = [];
+fetch("../data/products.json").then((r) => r.json()).then((items) => {
+  document.getElementById("list").innerHTML = items.slice(0, 6).map((p) => `<button data-id="${p.id}">Add ${escapeHtml(p.name)} (Rs ${p.price})</button>`).join(" ");
+  document.getElementById("list").addEventListener("click", (e) => {
+    const id = Number(e.target.dataset.id); if (!id) return;
+    cart = addItem(cart, items.find((p) => p.id === id));
+    document.getElementById("cart").innerHTML = render(cart);
+  });
+});
+</script>
+</body></html>
