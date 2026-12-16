@@ -1,10 +1,17 @@
 # Day 4: The DOM and events
 
-What I built: ...
+What I built: Built a Mini Shopping Cart using HTML and JavaScript. It allows users to add products, update quantities, calculate subtotal and 18% GST, and display the final total. I also implemented remove-item logic and safe HTML rendering.
 
-What it printed: ...
+What it printed: - Cart: 3 items, sub-total Rs 897, GST Rs 161, total Rs 1058
+- After removing Pen pack: 1 item(s)
+- A product name with `<script>` is shown as text, not run: OK
+- All cart tests passed.
 
-What I learned: ...
+What I learned: - How to use DOM elements and event listeners.
+- How to add and remove products from a cart.
+- How to calculate GST and total prices.
+- How to use JavaScript functions for testing.
+- How to display user data safely using HTML escaping.
 
 ![output](output_day4.png)
 
