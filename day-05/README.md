@@ -1,10 +1,16 @@
 # Day 5: fetch, JSON and async
 
-What I built: ...
+What I built: Created a local HTTP server using Node.js, fetched course data using fetch(), and handled JSON responses using async/await.
 
-What it printed: ...
+What it printed:
+-Status: 200 | courses: 6
+-Free courses: Python for beginners, Web basics: HTML, CSS, JS
+-Average paid fee: Rs 2749
+-Longest course: Cloud and DevOps - 6 weeks
+-Wrong path: 404 not found
+-Server down: caught the error
 
-What I learned: ...
+What I learned: Learned how to use fetch, JSON, async/await, HTTP status codes, and try-catch error handling in Node.js.
 
 ![output](output_day5.png)
 
